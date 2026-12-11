@@ -86,3 +86,7 @@ Anything more than 3% off every size is skipped with a warning; a square crop, f
 Inputs can be a folder (not searched recursively) or individual files.
 The script always writes new files and never changes the originals.
 Re-running it overwrites the files in the output folder.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
